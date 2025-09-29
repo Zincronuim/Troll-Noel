@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <title>Petit cadeau 🎁</title>
+  <style>
+    body {
+      background: url("https://media.tenor.com/Y6h_kW2KIe4AAAAC/mariah-carey.gif") center/cover no-repeat;
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: Arial, sans-serif;
+      color: white;
+      text-shadow: 2px 2px 5px black;
+    }
+    h1 {
+      font-size: 3em;
+      background: rgba(0,0,0,0.5);
+      padding: 20px;
+      border-radius: 20px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎄 Noël Approche 🎄</h1>
+  <audio id="trollAudio" autoplay loop>
+    <source src="https://files.catbox.moe/1n1yzu.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    const audio = document.getElementById("trollAudio");
+    
+    // Force le son à redémarrer si on essaie de le stopper
+    setInterval(() => {
+      if (audio.paused) {
+        audio.play();
+      }
+    }, 500);
+    
+    // Volume max 😈
+    audio.volume = 1.0;
+  </script>
+</body>
+</html>
